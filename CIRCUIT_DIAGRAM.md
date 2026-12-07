@@ -31,4 +31,3 @@
 - GND -> GND
 - VCC -> Pin A1
 
-*(Note: Ensure the SIM800L module has a stable power supply, as it can draw up to 2A during network transmission. Use a 10V 1000uf capacitor across VCC and GND if necessary.)*
